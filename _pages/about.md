@@ -1,6 +1,8 @@
 ---
 layout: about
 title: about
+seo_title: "Ravindrakumar M. Purohit: Speech and Audio Research"
+seo_description: "Ph.D. candidate at DAU, Gandhinagar, researching speech synthesis, voice conversion, speaker diarization and audio deepfake detection for Indic languages."
 # Under the name: the Hindi spelling (opened by the arrow after the name), then the membership line.
 subtitle: '<span class="native-name" id="native-name"><span class="clip"><span class="line"><span lang="hi">रविन्द्रकुमार एम. पुरोहित</span> <span class="say">(pronounced ruh-VIN-druh-koo-MAAR)</span></span></span></span>IEEE &amp; ACL Student Member'
 permalink: /

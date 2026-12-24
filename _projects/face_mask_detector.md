@@ -6,4 +6,5 @@ img: assets/img/projects/face_mask_detector.png
 importance: 1
 category: Machine Learning and Computer Vision
 redirect: https://github.com/iamshreeji-copy1
+sitemap: false # only forwards to GitHub, so it is not listed for search engines
 ---

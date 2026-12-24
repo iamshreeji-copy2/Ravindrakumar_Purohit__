@@ -6,4 +6,5 @@ img: assets/img/projects/language_identification.png
 importance: 3
 category: Machine Learning and Computer Vision
 redirect: https://github.com/iamshreeji-copy1
+sitemap: false # only forwards to GitHub, so it is not listed for search engines
 ---

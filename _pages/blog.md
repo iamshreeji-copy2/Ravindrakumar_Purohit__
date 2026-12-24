@@ -2,6 +2,7 @@
 layout: default
 permalink: /blog/
 title: blog
+seo_description: "Tutorials, research notes and photographs on speech and audio processing, conferences and travel."
 nav: true
 nav_order: 5
 pagination:

@@ -6,4 +6,5 @@ img: assets/img/projects/nft_marketplace.png
 importance: 3
 category: Web Applications and Distributed Systems
 redirect: https://github.com/iamshreeji-copy1
+sitemap: false # only forwards to GitHub, so it is not listed for search engines
 ---

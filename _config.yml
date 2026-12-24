@@ -112,7 +112,10 @@ max_width: 930px
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
-serve_schema_org: true # Include Schema.org in the HTML head
+serve_schema_org: false # structured data comes from _plugins/search_meta.rb instead
+person_alternate_names: # other ways people write the name, for search engines
+  - Ravindrakumar Purohit
+  - रविन्द्रकुमार एम. पुरोहित
 og_image: # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------

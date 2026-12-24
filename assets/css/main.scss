@@ -124,6 +124,7 @@ $gap: 1rem;
 
   // Shloka, translation and source: centred, with equal space between the three.
   blockquote.verse {
+    background: transparent; // let the page's background animation show through
     font-size: 0.95rem; // two sizes below the theme's quotation size
     margin: $section 0 0;
     padding: 0;
@@ -476,6 +477,60 @@ input.bibsearch-form-input {
 
   @media (max-width: 23rem) {
     bottom: 4.5rem; // the footer text wraps onto two lines
+  }
+}
+
+// Faint speech-processing animation behind every page (assets/js/speech-background.js).
+.speech-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transition: opacity 0.8s;
+}
+
+// Local preview only: picks which animation to show.
+.speech-bg-picker {
+  position: fixed;
+  bottom: 3.5rem;
+  left: 0.75rem;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.35rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  background: var(--global-bg-color);
+  font-size: 0.75rem;
+  text-align: left;
+
+  button {
+    padding: 0.15rem 0.5rem;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: var(--global-text-color-light);
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+
+    &[aria-pressed="true"] {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+    }
+  }
+
+  // Narrower screens: rows of numbers, so it does not sit on the text.
+  @media (max-width: 75rem) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: calc(100vw - 6rem);
+
+    span {
+      display: none;
+    }
   }
 }
 

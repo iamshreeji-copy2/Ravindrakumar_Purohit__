@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "Carefinder"
+seo_title: "Carefinder"
+seo_description: "A medicine delivery platform that compares prices across local pharmacies."
 description: "B2C medicine delivery platform with price comparison across local pharmacies (ASP.NET MVC, MySQL)"
 img: assets/img/projects/carefinder.png
 importance: 2

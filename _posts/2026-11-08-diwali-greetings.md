@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Diwali Greetings 2026
+seo_title: "Diwali Greetings 2026"
+seo_description: "Warm Diwali wishes in 23 languages, with festive artwork and fireworks."
 date: 2026-11-08
 description: Warm Diwali wishes, with greetings in 23 languages, festive artwork, and fireworks.
 categories: greetings

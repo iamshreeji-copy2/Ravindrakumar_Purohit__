@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "MLADDC and GGMDDC"
+seo_title: "MLADDC and GGMDDC"
+seo_description: "Two multilingual speech corpora for audio deepfake detection."
 description: "Multilingual audio deepfake detection corpora and evaluation frameworks"
 img: assets/img/projects/mladdc_ggmddc.png
 importance: 6

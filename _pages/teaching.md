@@ -2,6 +2,8 @@
 layout: page
 permalink: /teaching/
 title: teaching
+seo_title: "Teaching"
+seo_description: "Teaching experience, academic courses, and learning resources."
 description: Teaching assistantships and academic positions.
 nav: true
 nav_order: 4

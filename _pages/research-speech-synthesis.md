@@ -2,7 +2,8 @@
 layout: page
 permalink: /research/speech-synthesis/
 title: speech synthesis
-seo_title: "Speech Synthesis and Neural Vocoders"
+seo_title: "Speech Synthesis"
+seo_description: "Neural vocoders and text-to-speech research for low-resource Indian languages."
 description: "Neural vocoders and text-to-speech for Indian languages."
 ---
 

@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "NLP Language Identification"
+seo_title: "Language Identification"
+seo_description: "An NLP algorithm that identifies the language of a given text input."
 description: "NLP algorithm that identifies the language of a text input"
 img: assets/img/projects/language_identification.png
 importance: 3

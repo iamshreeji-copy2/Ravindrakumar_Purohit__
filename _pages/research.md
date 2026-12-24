@@ -2,7 +2,8 @@
 layout: page
 permalink: /research/
 title: research
-seo_title: "Research in Speech and Audio"
+seo_title: "Research"
+seo_description: "Research in speech synthesis, voice conversion, and speech signal processing."
 description: "Speech and audio signal processing, with a focus on low-resource and Indic languages."
 nav: true
 nav_order: 0.5

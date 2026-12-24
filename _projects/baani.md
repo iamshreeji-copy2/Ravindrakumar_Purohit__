@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "BAANI Punjabi Vocoder"
+seo_title: "BAANI Punjabi Vocoder"
+seo_description: "A 296M-parameter neural vocoder for end-to-end Punjabi speech synthesis."
 description: "296M-parameter neural vocoder for end-to-end Punjabi speech synthesis"
 img: assets/img/projects/baani.png
 importance: 3

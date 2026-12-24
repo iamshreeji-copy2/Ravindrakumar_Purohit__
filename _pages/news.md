@@ -1,7 +1,8 @@
 ---
 layout: page
 title: news
-seo_description: "Latest news: accepted papers, conferences, workshops and research updates."
+seo_title: "News"
+seo_description: "Research updates, academic milestones, and conference highlights."
 permalink: /news/
 ---
 

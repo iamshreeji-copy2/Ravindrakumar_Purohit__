@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "PRISM-V: A Multidimensional Evaluation of Pretrained Neural Vocoders for Speech Synthesis"
+seo_title: "PRISM-V Vocoder Benchmark"
+seo_description: "Announcing PRISM-V, an evaluation of pretrained neural vocoders for speech synthesis."
 date: 2026-09-05
 description: Releasing PRISM-V, a multidimensional evaluation of pretrained neural vocoders across four English speech corpora, diverse generative architectures, and edge deployment profiles.
 categories: research

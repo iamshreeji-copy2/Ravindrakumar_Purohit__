@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "FC-HiFiGAN and PPHiFi-TTS"
+seo_title: "FC-HiFiGAN and PPHiFi-TTS"
+seo_description: "Two GAN-based synthesis models for faster convergence and phonetic detail."
 description: "Phonetic-preserving and fast-converging audio synthesis models with batchwise normalization"
 img: assets/img/projects/fc_hifigan_pphifi_tts.png
 importance: 2

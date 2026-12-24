@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "NFT Marketplace and Blockchain"
+seo_title: "NFT Marketplace"
+seo_description: "Smart contracts for NFT marketplaces and a study of edge-cloud allocation."
 description: "Solidity smart contracts for NFT marketplaces and a study of blockchain edge-cloud resource allocation"
 img: assets/img/projects/nft_marketplace.png
 importance: 3

@@ -8,8 +8,7 @@ middle_name: M.
 last_name: Purohit
 contact_note: # none
 description: >
-  Ravindrakumar M. Purohit, Ph.D. Candidate in Speech and Audio Signal Processing at Dhirubhai Ambani University (DAU).
-  Research in speech synthesis (TTS, vocoders), voice conversion, speaker diarization, and audio deepfake detection.
+  Ph.D. Candidate at DAU, working on speech AI and low-resource languages.
 footer_text: >
   All rights reserved.
 keywords: Ravindrakumar Purohit, speech synthesis, neural vocoder, voice conversion, speaker diarization, audio deepfake detection, Indic languages, DAU
@@ -111,8 +110,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: true # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # structured data comes from _plugins/search_meta.rb instead
+serve_og_meta: false # link-preview tags come from _plugins/seo_metadata.rb instead
+og_locale: en_US
+serve_schema_org: false # structured data comes from _plugins/seo_metadata.rb instead
 person_alternate_names: # other ways people write the name, for search engines
   - Ravindrakumar Purohit
   - रविन्द्रकुमार एम. पुरोहित

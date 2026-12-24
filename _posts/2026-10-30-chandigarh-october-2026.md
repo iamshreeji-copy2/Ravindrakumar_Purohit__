@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Chandigarh, October 2026
+seo_title: "Chandigarh, October 2026"
+seo_description: "Photos from a Chandigarh tour and ConfAI 2026 at Plaksha University, Mohali."
 date: 2026-10-30
 description: Photographs from a tour of Chandigarh and ConfAI 2026 at Plaksha University, Mohali.
 # The same sentence with links, shown on the blog list.

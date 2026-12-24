@@ -3,6 +3,7 @@ layout: page
 permalink: /research/audio-deepfake-detection/
 title: audio deepfake detection
 seo_title: "Audio Deepfake Detection"
+seo_description: "Research on telling real speech from machine-generated speech, with new datasets."
 description: "Telling real speech from machine-generated speech."
 ---
 

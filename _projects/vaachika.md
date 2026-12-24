@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "Vaachika"
+seo_title: "Vaachika Marathi Vocoder"
+seo_description: "A GAN-based neural vocoder for Marathi text-to-speech synthesis."
 description: "GAN-based neural vocoder for Marathi text-to-speech synthesis"
 img: assets/img/projects/vaachika.png
 importance: 5

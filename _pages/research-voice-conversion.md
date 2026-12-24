@@ -3,6 +3,7 @@ layout: page
 permalink: /research/voice-conversion/
 title: voice conversion
 seo_title: "Voice Conversion"
+seo_description: "Voice conversion research using GANs and selective state space models."
 description: "Changing who a voice sounds like while keeping what is said."
 ---
 

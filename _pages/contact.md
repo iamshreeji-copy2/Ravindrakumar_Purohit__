@@ -3,6 +3,7 @@ layout: page
 permalink: /contact/
 title: contact
 seo_title: "Contact"
+seo_description: "Connect for research collaborations and professional inquiries."
 description: "Email addresses, lab, and academic profiles."
 nav: true
 nav_order: 6

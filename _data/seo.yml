@@ -1,0 +1,6 @@
+# Search and link-preview text for hand-written files that have no front matter.
+# Every other page sets `seo_title` and `seo_description` in its own front matter.
+standalone:
+  diwali-2026/index.html:
+    title: Diwali Greetings
+    description: Warm Diwali wishes and greetings from Ravindrakumar M. Purohit.

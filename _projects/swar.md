@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "Swar Vocoder"
+seo_title: "Swar Vocoder"
+seo_description: "Longformer and speaker-aware GAN vocoders for Gujarati and Hindi speech."
 description: "Longformer and speaker-aware GAN vocoders for low-resource Indic speech synthesis (Gujarati and Hindi)"
 img: assets/img/projects/swar.png
 importance: 4

@@ -2,6 +2,8 @@
 layout: page
 permalink: /publications/
 title: publications
+seo_title: "Publications"
+seo_description: "Research publications in international conferences and academic journals."
 description: "Peer-reviewed journal articles, conference and workshop papers, and open benchmarks, newest first. J: journal, C: conference, W: workshop, B: benchmark."
 nav: true
 nav_order: 1

@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "PRISM-V"
+seo_title: "PRISM-V Benchmark"
+seo_description: "A benchmark of pretrained neural vocoders along five quality dimensions."
 description: "Multidimensional benchmark of pretrained neural vocoders across four English speech corpora"
 img: assets/img/projects/prism_v.png
 importance: 1

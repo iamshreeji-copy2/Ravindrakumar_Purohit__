@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Best Resources to Learn Speech Signal Processing in 2026
+seo_title: "Speech Processing Resources"
+seo_description: "A 2026 roadmap of books, toolkits, and models for learning speech processing."
 date: 2026-07-26
 description: A curated roadmap to textbooks, coding toolkits, and modern deep learning models for mastering speech processing in 2026.
 categories: tutorials

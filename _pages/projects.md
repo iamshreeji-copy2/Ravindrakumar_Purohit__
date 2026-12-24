@@ -1,6 +1,8 @@
 ---
 layout: page
 title: projects
+seo_title: "Projects"
+seo_description: "Speech AI projects, models, datasets, and research demonstrations."
 permalink: /projects/
 description: Research implementations, speech models, datasets, and engineering projects.
 nav: true

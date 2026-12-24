@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Kolkata, December 2026
+seo_title: "Kolkata, December 2026"
+seo_description: "Photos from Kolkata, including a deepfake detection panel at ICVGIP 2026."
 date: 2026-12-24
 description: Photographs from Kolkata, including a deepfake detection panel at ICVGIP 2026.
 categories: photos

@@ -2,7 +2,8 @@
 layout: page
 permalink: /research/speech-recognition-and-diarization/
 title: speech recognition and speaker diarization
-seo_title: "Speech Recognition and Speaker Diarization"
+seo_title: "Speech Recognition and Diarization"
+seo_description: "Research on Indic speech recognition, dysarthric speech, and speaker diarization."
 description: "Working out what was said, and who said it."
 ---
 

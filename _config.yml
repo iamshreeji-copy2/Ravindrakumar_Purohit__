@@ -300,6 +300,10 @@ defaults:
       path: "diwali-2026/index1.html" # unlisted greeting, shared by its direct link only
     values:
       sitemap: false
+  - scope:
+      path: "googlecd9425e554443acf.html" # Google Search Console ownership file
+    values:
+      sitemap: false
 
 sass:
   style: compressed

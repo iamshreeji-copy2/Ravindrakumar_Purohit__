@@ -1,0 +1,21 @@
+# Badge shown beside each publication (the `abbr` field in papers.bib).
+# Only list venues that have a `url`: without one the theme prints black text on the colour.
+# Unlisted venues get the theme's default badge.
+"IJCNN":
+  url: https://attend.ieee.org/wcci-2026/ # IJCNN 2026 is part of IEEE WCCI 2026
+  color: "#6a1b9a"
+"PReMI":
+  url: https://premi25.iitd.ac.in/
+  color: "#00695c"
+"APSIPA ASC":
+  url: https://www.apsipa.org/
+  color: "#1565c0"
+"EUSIPCO":
+  url: https://eusipco2025.org/
+  color: "#ad1457"
+"Cluster Comput.":
+  url: https://link.springer.com/journal/10586
+  color: "#b23b00"
+"PRISM-V":
+  url: https://iamshreeji-copy2.github.io/open_vocoder_leaderboard/
+  color: "#4f46e5"

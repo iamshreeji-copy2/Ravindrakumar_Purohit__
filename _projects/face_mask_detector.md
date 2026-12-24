@@ -1,0 +1,9 @@
+---
+layout: page
+title: "Face-Mask Detector (YOLOv5)"
+description: "Real-time deep learning model detecting improper mask usage or unmasked faces"
+img: assets/img/projects/face_mask_detector.png
+importance: 1
+category: Machine Learning and Computer Vision
+redirect: https://github.com/iamshreeji-copy1
+---

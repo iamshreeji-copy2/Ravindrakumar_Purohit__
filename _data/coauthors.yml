@@ -1,0 +1,29 @@
+# Co-author links. ORCID iDs are the ones deposited with Springer for these papers.
+# Your own name, listed here so it links to your ORCID record (see `scholar:` in _config.yml).
+"purohit":
+  - firstname: ["Ravindrakumar M.", "Ravindra M.", "Ravindrakumar"]
+    url: https://orcid.org/0009-0009-0061-1278
+
+"patil":
+  - firstname: ["Hemant A.", "Hemant"]
+    url: https://sites.google.com/site/hemantpatildaiict/
+
+"hothi":
+  - firstname: ["Vijay"]
+    url: https://orcid.org/0000-0001-9808-9741
+
+"pandit":
+  - firstname: ["Saroj"]
+    url: https://orcid.org/0009-0008-5231-7081
+
+"wade":
+  - firstname: ["Kaustubh S.", "Kaustubh"]
+    url: https://orcid.org/0009-0008-0103-7354
+
+"gajre":
+  - firstname: ["Kunjan"]
+    url: https://orcid.org/0009-0008-7003-2397
+
+"gupta":
+  - firstname: ["Rajnidhi"]
+    url: https://orcid.org/0009-0007-6500-0043

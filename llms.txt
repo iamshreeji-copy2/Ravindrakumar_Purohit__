@@ -1,0 +1,27 @@
+# Ravindrakumar M. Purohit
+
+> Ph.D. Candidate in Speech and Audio Signal Processing at Dhirubhai Ambani University (DAU, formerly DA-IICT), Gandhinagar, Gujarat, India.
+
+## Contact
+- Website: https://ravindrakumarpurohit.xyz
+- Google Scholar: https://scholar.google.com/citations?user=vLEJ5JEAAAAJ
+- ORCID: https://orcid.org/0009-0009-0061-1278
+- GitHub: https://github.com/iamshreeji-copy1
+- LinkedIn: https://www.linkedin.com/in/iamshreeji/
+
+## Research Interests
+Speech and audio signal processing, deep learning speech synthesis (text-to-speech and neural vocoders), voice conversion,
+speaker diarization, and audio deepfake detection for low-resource and Indic languages.
+
+## Selected Publications
+- SSMamba-VC: selective state spaces for voice conversion (IJCNN 2026). https://doi.org/10.1109/ijcnn69854.2026.11729097
+- BAANI: a 296M-parameter neural vocoder for Punjabi (APSIPA ASC 2025). https://doi.org/10.1109/apsipaasc65261.2025.11249045
+- Swar: a Longformer-based GAN vocoder for Gujarati (EUSIPCO 2025). https://doi.org/10.23919/eusipco63237.2025.11226237
+- FCHiFi-GAN: faster convergence with batchwise normalization (ICPR 2024). https://doi.org/10.1007/978-3-031-78119-3_25
+- FedBlocks: federated learning and blockchain for IoT healthcare (Cluster Computing, 2025). https://doi.org/10.1007/s10586-024-04738-3
+- MLADDC: multilingual audio deepfake detection corpus (NeurIPS 2024 Audio Imagination workshop). https://openreview.net/forum?id=ic3HvoOTeU
+
+## Full list
+- Publications: https://ravindrakumarpurohit.xyz/publications/
+- BibTeX: https://ravindrakumarpurohit.xyz/assets/bibliography/ravindrakumar_purohit_publications.bib
+- CV: https://ravindrakumarpurohit.xyz/cv/

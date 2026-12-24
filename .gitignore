@@ -1,18 +1,21 @@
-node_modules
-.DS_Store
-dist
-*.local
+_site
+.bundle
+.DS_store
 .idea
-.presite
-dist-ssr
-.vite-ssg-temp
-components.d.ts
-auto-imports.d.ts
-temp
-sponsors.*
-drafts
-*.log
-src/data/sponsors-circles.json
-public/assets/fonts
-public/models/
+.jekyll-cache
+.jekyll-metadata
+.ruby-version
+.sass-cache
+.tweet-cache
+.venv
+assets/libs/
+assets/rendercv/rendercv_output/*.typ
+al-folio-upgrade-report.md
+node_modules/
+output/playwright/
+test-results/
+vendor
 
+# Python bytecode from bin/ helper scripts
+__pycache__/
+*.pyc

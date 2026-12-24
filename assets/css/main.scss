@@ -1,0 +1,557 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+// ---------------------------------------------------------------------------
+// Local additions: one vertical rhythm for the whole site.
+// Every section heading gets $section above it and $gap below it.
+// ---------------------------------------------------------------------------
+$section: 3rem;
+$gap: 1rem;
+
+.post {
+  .post-header {
+    margin-bottom: 2rem;
+
+    p:empty {
+      display: none;
+    }
+
+    .post-description,
+    .desc {
+      margin-bottom: 0;
+    }
+  }
+
+  > h2,
+  article > h2,
+  article > .clearfix > h2,
+  article.post-content h2,
+  article.post-content h3,
+  .publications > h2.pub-section,
+  .publications h2.bibliography,
+  .projects h2.category {
+    margin-top: $section;
+    margin-bottom: $gap;
+  }
+
+  // Nothing extra between a heading and the block that follows it.
+  h2 + .publications,
+  h2 + .news {
+    margin-top: 0;
+  }
+
+  h2.pub-section + h2.bibliography,
+  .publications:first-child > h2:first-child,
+  h2 + .publications > h2.bibliography:first-child,
+  article > h2:first-child,
+  .projects > a:first-child > h2.category,
+  article.post-content hr + h2,
+  article.post-content hr + h3 {
+    margin-top: 0;
+  }
+
+  .publications ol.bibliography:last-child,
+  .publications ol.bibliography > li:last-child,
+  .news table,
+  .projects .card {
+    margin-bottom: 0;
+  }
+
+  .projects .row > .col {
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  h2 + table tr:first-child > *,
+  h2 + .news tr:first-child > *,
+  h2 + .publications ol.bibliography > li:first-child {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .news tr:last-child > * {
+    padding-bottom: 0;
+  }
+
+  .projects .row {
+    row-gap: $gap;
+  }
+
+  .social {
+    margin-top: $section;
+  }
+
+  // Half above and half below the line, so headings sit $section under the text.
+  article.post-content hr {
+    margin: $section * 0.5 0;
+  }
+
+  .cv .card-title {
+    margin-bottom: $gap;
+  }
+
+  // Shloka, translation and source: centred, with equal space between the three.
+  blockquote.verse {
+    margin: $section 0 0;
+    padding: 0;
+    border-left: none;
+    text-align: center;
+
+    p {
+      margin: 0;
+    }
+
+    p + p {
+      margin-top: $gap;
+    }
+
+    // Shloka in bold, meaning in italics.
+    strong {
+      font-weight: 700;
+    }
+
+    em {
+      font-weight: 400;
+    }
+
+    .source {
+      font-size: 0.85em;
+    }
+  }
+}
+
+// Home page news keeps every item in a scrolling box. The soft lower edge makes a row there
+// read as "scroll for more" rather than as cut off.
+.post .news .news-scroll {
+  max-height: 24rem;
+  overflow-y: auto;
+  padding-bottom: 2rem;
+  // Two masks: one fades the text's lower edge, the other keeps the scrollbar solid.
+  -webkit-mask:
+    linear-gradient(to bottom, #000 calc(100% - 2.5rem), transparent) left / calc(100% - 10px) 100% no-repeat,
+    linear-gradient(#000, #000) right / 10px 100% no-repeat;
+  mask:
+    linear-gradient(to bottom, #000 calc(100% - 2.5rem), transparent) left / calc(100% - 10px) 100% no-repeat,
+    linear-gradient(#000, #000) right / 10px 100% no-repeat;
+}
+
+// Scrollbars in the theme colour, for the page and for scrolling boxes, in light and dark.
+// Chrome, Edge and Safari use the ::-webkit- rules; Firefox uses the standard properties.
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--global-theme-color);
+  border: 2px solid var(--global-bg-color);
+  border-radius: 10px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--global-theme-color) transparent;
+  }
+}
+
+// Photo slideshow for blog posts: moves right to left on its own, one photo every $hold seconds,
+// with no controls. The class slides-N gives the number of photos.
+$hold: 5; // seconds per photo
+$move: 0.8; // seconds a change takes
+
+// All slides share one grid cell, so the box fits the photo plus the longest caption.
+.slideshow {
+  display: grid;
+  margin: 0 0 $section * 0.5;
+  overflow: clip; // clip, not hidden: focusing a caption link must not scroll the box
+
+  .slide {
+    grid-area: 1 / 1;
+    min-width: 0;
+    margin: 0;
+    animation-delay: calc(var(--i) * #{$hold}s - #{$move}s);
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: backwards;
+  }
+
+  .frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    min-height: 15rem;
+    max-height: calc(100vh - 350px); // photo and caption stay on screen under the page title
+    overflow: hidden; // keeps the blur inside
+    border-radius: 8px;
+    background: #000;
+  }
+
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+
+  // A blurred copy fills the space beside portrait photos, so nothing is cropped.
+  .backdrop {
+    object-fit: cover;
+    filter: blur(18px) brightness(0.5);
+    transform: scale(1.1);
+  }
+
+  .photo {
+    object-fit: contain;
+  }
+
+  figcaption {
+    padding: 0.6rem 0.25rem 0;
+    color: var(--global-text-color);
+    font-size: 0.875rem;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  // For links in captions: pointing at a caption holds its slide, tabbing to a link shows its slide.
+  &:has(figcaption:hover) .slide {
+    animation-play-state: paused;
+  }
+
+  &:has(a:focus-visible) .slide {
+    animation: none;
+    visibility: hidden;
+  }
+
+  &:has(a:focus-visible) .slide:has(a:focus-visible) {
+    visibility: visible;
+  }
+}
+
+@for $n from 2 through 12 {
+  $cycle: $n * $hold;
+  $in: math.percentage(math.div($move, $cycle));
+  $out: math.percentage(math.div($hold, $cycle));
+  $gone: math.percentage(math.div($hold + $move, $cycle));
+
+  .slideshow.slides-#{$n} .slide {
+    animation-name: slide-#{$n};
+    animation-duration: #{$cycle}s;
+  }
+
+  // In from the right, stay, out to the left.
+  @keyframes slide-#{$n} {
+    0% {
+      transform: translateX(100%);
+    }
+
+    #{$in},
+    #{$out} {
+      transform: translateX(0);
+    }
+
+    #{$gone},
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  @keyframes fade-#{$n} {
+    0% {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    #{$in},
+    #{$out} {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    #{$gone},
+    100% {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+
+  // On devices set to reduce motion, photos cross-fade instead of sliding.
+  @media (prefers-reduced-motion: reduce) {
+    .slideshow.slides-#{$n} .slide {
+      animation-name: fade-#{$n};
+    }
+  }
+}
+
+// Hindi name and pronunciation, opened by the small arrow after the name on the home page.
+// The grid row grows from nothing to its full height, so the text below glides down and back up.
+.post-header .native-name {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.7s ease-in-out,
+    opacity 0.5s ease-in-out,
+    visibility 0.7s;
+
+  &.is-open {
+    grid-template-rows: 1fr;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .clip {
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .line {
+    display: block;
+    padding-bottom: 0.4rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition:
+      opacity 0.5s,
+      visibility 0.5s;
+  }
+
+  [lang="hi"] {
+    margin-right: 0.4rem;
+    font-size: 1rem;
+  }
+
+  .say {
+    display: inline-block; // moves to its own line as one piece on phones
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+  }
+}
+
+.name-toggle {
+  margin-left: 0.5rem;
+  padding: 0.25rem 0.4rem;
+  border: 0;
+  color: var(--global-text-color-light);
+  background: transparent;
+  font-size: 0.9rem;
+  vertical-align: middle;
+  cursor: pointer;
+
+  i {
+    display: inline-block;
+    transition: transform 0.4s;
+  }
+
+  &[aria-expanded="true"] i {
+    transform: rotate(180deg);
+  }
+
+  &:hover,
+  &[aria-expanded="true"] {
+    color: var(--global-theme-color);
+  }
+}
+
+// Links inside a blog list summary should look like links.
+.post-list li p:not([class]) a {
+  color: var(--global-theme-color);
+}
+
+// The publications "Type to filter" box uses the page colours (by default it is light on the dark theme).
+input.bibsearch-form-input {
+  color: var(--global-text-color);
+  background: var(--global-bg-color);
+  border-color: var(--global-divider-color);
+
+  &:focus {
+    border-color: var(--global-theme-color);
+  }
+
+  &::placeholder {
+    color: var(--global-text-color-light);
+  }
+}
+
+// Back-to-top button: the arrow is centred in the circle (its library sizes it for a larger one),
+// and it fades in with a short rise.
+#back-to-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s;
+
+  svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+    transition: transform 0.2s ease;
+  }
+
+  &:hover svg {
+    transform: translateY(-2px);
+  }
+
+  &.hidden {
+    visibility: hidden; // otherwise it can still be clicked while invisible
+    transform: translateY(0.5rem);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition:
+      opacity 0.25s,
+      visibility 0.25s;
+
+    &.hidden,
+    &:hover svg {
+      transform: none;
+    }
+  }
+}
+
+// Lift it clear of the fixed footer, which otherwise covers the bottom of the circle.
+:root #back-to-top {
+  bottom: 3.25rem;
+
+  @media (max-width: 23rem) {
+    bottom: 4.5rem; // the footer text wraps onto two lines
+  }
+}
+
+// Your own name in publication lists: blue, and linked to your ORCID record.
+$me: 'a[href^="https://orcid.org/0009-0009-0061-1278"]';
+
+.publications ol.bibliography li .author #{$me} {
+  color: #1d4ed8;
+  border-bottom: 1px solid currentColor;
+}
+
+html[data-theme="dark"] .publications ol.bibliography li .author #{$me} {
+  color: #7aa2ff;
+}
+
+// ---------------------------------------------------------------------------
+// Loading order: blocks appear from the top of the page downwards, settling at 1x scale.
+// `backwards` hides a block only until its turn and leaves no transform behind.
+// ---------------------------------------------------------------------------
+$step: 0.09s;
+$last: 12; // blocks after this one share the final delay
+
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .post > .post-header,
+  .header-bar,
+  .tag-category-list,
+  .post-list > li,
+  .post > article > :not(.clearfix, .publications, .projects, .cv),
+  .post > article > .clearfix > *,
+  .publications > *,
+  .projects > *,
+  .cv > * {
+    animation: settle 0.5s ease-out backwards;
+  }
+
+  @for $i from 1 through $last + 1 {
+    // The final round also catches every later block.
+    $nth: "#{$i}";
+
+    @if $i > $last {
+      $nth: "n + #{$i}";
+    }
+
+    .post > article > :nth-child(#{$nth}),
+    .post > article > .clearfix > :nth-child(#{$nth}),
+    .projects > :nth-child(#{$nth}),
+    .cv > :nth-child(#{$nth}),
+    .post-list > li:nth-child(#{$nth}) {
+      animation-delay: $i * $step;
+    }
+
+    // Publications page: the list starts after the links and the search box.
+    .post > article > .publications > :nth-child(#{$nth}) {
+      animation-delay: ($i + 2) * $step;
+    }
+
+    // Home page: everything below the introduction waits for it.
+    .post > article > .clearfix ~ :nth-child(#{$nth}) {
+      animation-delay: ($i + 5) * $step;
+    }
+  }
+
+  .post > article > .clearfix ~ .publications > * {
+    animation-delay: 11 * $step;
+  }
+
+  footer {
+    animation: appear 0.5s ease-out 1s backwards;
+  }
+
+  // Gentle zoom under the pointer.
+  .publications .preview,
+  .projects .card {
+    transition: transform 0.25s ease;
+  }
+
+  .publications ol.bibliography > li:hover .preview,
+  .projects .card:hover {
+    transform: scale(1.03);
+  }
+}

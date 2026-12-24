@@ -1,0 +1,46 @@
+# News timeline, newest first. `date` is shown as written (month precision).
+# Style: one full sentence per item, and no bold, so that all links look alike.
+- date: Dec 2026
+  text: Attended the Forensic Detection of Deepfake Media (FDDM) workshop of [ICVGIP 2026](https://icvgip.in/2026/) at [ISI Kolkata](https://www.isical.ac.in/).
+- date: Dec 2026
+  text: Attended [IndoML 2026, the Indian Symposium on Machine Learning](https://indoml.in/), in Kolkata.
+- date: Dec 2026
+  text: Attended [CODS 2026](https://ikdd.acm.org/cods-2026/) (formerly CODS-COMAD), the ACM IKDD data science conference, at [DAU, Gandhinagar](https://www.daiict.ac.in/).
+- date: Oct 2026
+  text: Attended [ConfAI 2026](https://www.conf-ai.in/), the Conference on Artificial Intelligence, at [Plaksha University, Mohali](https://plaksha.edu.in/).
+- date: Sep 2026
+  text: Released [PRISM-V](/blog/2026/prism-v-vocoder-benchmark/), a multidimensional evaluation of pretrained neural vocoders for speech synthesis.
+- date: Jul 2026
+  text: Published a learning roadmap, [Best Resources to Learn Speech Signal Processing in 2026](/blog/2026/speech-signal-processing-resources/).
+- date: Jun 2026
+  text: Presented a paper on [SSMamba-VC](/publications/#purohit2026ssmambavc) and chaired a session at [IJCNN 2026](https://attend.ieee.org/wcci-2026/).
+- date: Dec 2025
+  text: Presented three papers at PReMI 2025, on [multi-scale speaker diarization](/publications/#purohit2026diarization), [LaghuVani](/publications/#wade2026laghuvani), and [Whisper evaluation](/publications/#pandit2026whisper).
+- date: Dec 2025
+  text: Presented NaadSindhu at IndoML 2025, supported by a travel grant.
+- date: Nov 2025
+  text: Served as a reviewer for IEEE ICASSP and the journal Applied Soft Computing.
+- date: Oct 2025
+  text: Three papers were accepted at PReMI 2025.
+- date: Sep 2025
+  text: Presented [Swar, a Longformer-based GAN vocoder](/publications/#purohit2025swargujarati), at EUSIPCO 2025.
+- date: Sep 2025
+  text: Papers on [BAANI](/publications/#kumar2025baani) and the [DAU-KDAH corpus](/publications/#shah2025daukdah) were accepted at APSIPA ASC 2025.
+- date: Sep 2025
+  text: Received a US$1,000 Google Cloud Research Grant.
+- date: Jul 2025
+  text: Won the Five-Minute Presentation (5MPT) competition at S4P.
+- date: Dec 2024
+  text: Received the Student Research Excellence Award for 2024/25.
+- date: Nov 2024
+  text: Papers on [GGMDDC](/publications/#purohit2024ggmddc), [PPHiFi-TTS](/publications/#purohit2024pphifitts), and [GPGAN-VC](/publications/#purohit2024gpganvc) were accepted at APSIPA ASC 2024.
+- date: Nov 2024
+  text: A paper on [FC-HiFiGAN](/publications/#purohit2025fchifigan) was accepted at ICPR 2024.
+- date: Jul 2024
+  text: Volunteered at the S4P Speech Summer School.
+- date: Dec 2023
+  text: Qualified the Gujarat State Eligibility Test (GSET) for Assistant Professor.
+- date: Aug 2023
+  text: Joined the Speech Research Lab at [DAU](https://www.daiict.ac.in/) as a Ph.D. candidate.
+- date: May 2023
+  text: Completed an M.Tech. in Data Science at Nirma University.

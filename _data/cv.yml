@@ -1,0 +1,127 @@
+cv:
+  # No name, title, website or summary: they only repeat the home page (and would add a contact box).
+  sections:
+    Education:
+      - institution: Dhirubhai Ambani University (DAU, formerly DA-IICT)
+        location: Gandhinagar
+        area: Computer Science / Speech Signal Processing
+        studyType: Ph.D.
+        start_date: 2023-08
+        end_date: ""
+        highlights:
+          - "Since August 2023. Supervisor: [Prof. (Dr.) Hemant A. Patil](https://sites.google.com/site/hemantpatildaiict/)."
+          - "Coursework: Machine Learning (IE406), Speech Communication (CT437), Advance Digital Signal Processing (CT421), GANs for Speech Applications (PC831), Signal and System (CT1204), Research Methodology (PC874)."
+      - institution: Institute of Technology, Nirma University
+        location: Ahmedabad
+        area: Computer Science and Engineering (Data Science)
+        studyType: M.Tech.
+        start_date: 2021-08
+        end_date: 2023-04
+        highlights:
+          - "August 2021 to April 2023. CGPA: 7.57 / 10."
+      - institution: Gujarat Technological University (GTU)
+        location: Rajkot
+        area: Computer Engineering
+        studyType: B.E.
+        start_date: 2016-08
+        end_date: 2020-08
+        highlights:
+          - "August 2016 to August 2020. CGPA: 6.83 / 10."
+
+    Experience:
+      - company: Dhirubhai Ambani University (DAU)
+        position: Teaching Assistant
+        location: Gandhinagar
+        start_date: 2023-08
+        end_date: ""
+        highlights:
+          - "Winter 2026: IT113 Programming in C (350+ students)."
+          - "Winter 2025: IT584 Approximation Algorithms (100+ students)."
+          - "Fall 2024: IE403 Human Computer Interaction (105+ students)."
+          - "Winter 2024: IT205 and IT206, C++ and Data Structures (350+ students)."
+          - "Fall 2023: Managed logistics and operations for IT112 and IT113, leading 10 TAs for 350+ students. Evaluated B.Tech and M.Tech presentations and assisted in UG/PG admissions."
+      - company: IIT Gandhinagar
+        position: Junior Research Fellow
+        location: Gandhinagar
+        date: 2023-06
+        summary: June to August 2023
+        highlights:
+          - Created and implemented benchmark evaluation tasks for low-level Natural Language Processing (NLP).
+      - company: Ganpat University
+        position: Assistant Professor
+        location: Mahesana
+        date: 2023-05
+        summary: May to June 2023
+        highlights:
+          - Taught and mentored undergraduate students in computing and engineering.
+      - company: Nirma University
+        position: Teaching Assistant
+        location: Ahmedabad
+        start_date: 2021-08
+        end_date: 2022-02
+        summary: August 2021 to February 2022
+        highlights:
+          - Conducted technical reviews and research on AWS Cloud Services under Dr. Ajay Patel.
+
+    Honors and Awards:
+      - title: Google $1,000 Research Grant
+        date: 2025-09
+        awarder: Google
+        summary: To develop, train, and deploy speech processing models on Google Cloud Platform (September 2025 to September 2026).
+      - title: Winner, 5-Minute Pitch Talk (5MPT) 2025
+        date: 2025
+        awarder: Dhirubhai Ambani University
+        summary: First place, with a ₹5,000 cash prize.
+      - title: IndoML 2025 Travel Grant and Accommodation
+        date: 2025-12
+        awarder: IndoML Graduate Forum
+        summary: Presented NaadSindhu (December 19–21, 2025).
+      - title: Student Research Excellence (SRE) Award
+        date: 2024
+        awarder: Dhirubhai Ambani University
+        summary: Awarded for two consecutive academic years (2023–24 and 2024–25) in recognition of publication output.
+
+    Professional Service:
+      - bullet: "**Peer reviewer (2024 to present):** *Applied Soft Computing* (Elsevier, Q1), IEEE ICASSP 2026, APSIPA ASC 2025, IJCNN 2026, ICICST 2026."
+      - bullet: "**Session chair:** IJCNN 2026."
+      - bullet: "**Volunteer:** S4P Speech Summer School, July 2024."
+      - bullet: "**Clinical speech data collection:** Phase-III, Kokilaben Dhirubhai Ambani Hospital (KDAH), Mumbai, February 2025, following ICH Good Clinical Practice E6 (R2) guidelines."
+
+    Certificates:
+      - name: Gujarat State Eligibility Test (GSET) for Assistant Professor
+        issuer: Accredited by UGC, New Delhi; conducted by MSU Baroda
+        date: 2023
+      - name: Machine Learning, Virtual Internship
+        issuer: MathWorks
+      - name: ICH Good Clinical Practice E6 (R2)
+        issuer: Certification score 89%
+
+    Memberships:
+      - bullet: "IEEE, Student Member (Gujarat Section, 2025)."
+      - bullet: "ACL, Student Member."
+      - bullet: "IAENG (International Association of Engineers), Lifetime Member (2022)."
+
+    Skills:
+      - name: Programming Languages
+        keywords: [Python, C, SQL]
+      - name: Frameworks and Deep Learning
+        keywords: [PyTorch, TensorFlow, Scikit-learn]
+      - name: Audio and Signal Processing
+        keywords: [Librosa, NumPy, SciPy]
+      - name: Data Analysis and Visualization
+        keywords: [Pandas, Seaborn, Matplotlib, Plotly, Tableau, Power BI, OriginPro]
+      - name: IDEs and Platforms
+        keywords: [Visual Studio Code, Jupyter Notebook, MATLAB, AWS Cloud Console]
+      - name: Systems and Documentation
+        keywords: [Ubuntu Linux, Windows, Overleaf / LaTeX, Sphinx]
+
+    Academic Interests:
+      - name: Research
+        keywords:
+          [
+            Speech synthesis (TTS and neural vocoders),
+            Voice conversion,
+            Speaker diarization,
+            Audio deepfake detection,
+            Low-resource and Indic languages,
+          ]

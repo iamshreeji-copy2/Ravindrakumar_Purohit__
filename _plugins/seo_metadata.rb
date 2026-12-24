@@ -61,7 +61,7 @@ module SeoMetadata
         when "category" then ["Posts in #{words(value)}", "All posts in the #{words(value).downcase} category by #{name}."]
         else ["Posts from #{kind}", "All blog posts from #{kind}, written by #{name}."]
         end
-      { title: title, description: description, url: url, type: "website", noindex: true }
+      { title: title, description: description, url: url, type: "website", image: site.config["og_image"], noindex: true }
     end
 
     # What one page should say about itself.
@@ -128,6 +128,14 @@ module SeoMetadata
       if meta[:image]
         image = meta[:image].include?("://") ? meta[:image] : address(site, meta[:image])
         lines << tag("property", "og:image", image) << tag("name", "twitter:image", image)
+        # The size and description of the site's own picture, which some apps want up front.
+        if meta[:image] == site.config["og_image"]
+          width, height = site.config["og_image_size"]
+          alt = "Speech waveform above the name #{name}"
+          lines << tag("property", "og:image:type", "image/png")
+          lines << tag("property", "og:image:width", width) << tag("property", "og:image:height", height)
+          lines << tag("property", "og:image:alt", alt) << tag("name", "twitter:image:alt", alt)
+        end
       end
       lines << tag("name", "twitter:card", has_image || meta[:image] ? "summary_large_image" : "summary")
       lines << tag("name", "twitter:title", title)

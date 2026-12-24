@@ -116,7 +116,8 @@ serve_schema_org: false # structured data comes from _plugins/seo_metadata.rb in
 person_alternate_names: # other ways people write the name, for search engines
   - Ravindrakumar Purohit
   - रविन्द्रकुमार एम. पुरोहित
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: /assets/img/link-preview.png # picture shown with shared links: keep it under 600 KB
+og_image_size: [1200, 630]
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

@@ -124,6 +124,7 @@ $gap: 1rem;
 
   // Shloka, translation and source: centred, with equal space between the three.
   blockquote.verse {
+    font-size: 0.95rem; // two sizes below the theme's quotation size
     margin: $section 0 0;
     padding: 0;
     border-left: none;
@@ -131,6 +132,7 @@ $gap: 1rem;
 
     p {
       margin: 0;
+      text-wrap: balance; // no single word left on its own line on phones
     }
 
     p + p {
@@ -148,6 +150,16 @@ $gap: 1rem;
 
     .source {
       font-size: 0.85em;
+    }
+
+    // Hyphenated word pairs stay on one line.
+    .pair {
+      white-space: nowrap;
+    }
+
+    // Clips the text while it changes between English and Hindi.
+    .versions {
+      overflow: hidden;
     }
   }
 }
@@ -366,7 +378,8 @@ $move: 0.8; // seconds a change takes
   }
 }
 
-.name-toggle {
+.name-toggle,
+.verse-toggle {
   margin-left: 0.5rem;
   padding: 0.25rem 0.4rem;
   border: 0;
@@ -381,14 +394,21 @@ $move: 0.8; // seconds a change takes
     transition: transform 0.4s;
   }
 
-  &[aria-expanded="true"] i {
+  &[aria-expanded="true"] i,
+  &[aria-pressed="true"] i {
     transform: rotate(180deg);
   }
 
   &:hover,
-  &[aria-expanded="true"] {
+  &[aria-expanded="true"],
+  &[aria-pressed="true"] {
     color: var(--global-theme-color);
   }
+}
+
+.verse-toggle {
+  display: block;
+  margin: 0.4rem auto 0;
 }
 
 // Links inside a blog list summary should look like links.

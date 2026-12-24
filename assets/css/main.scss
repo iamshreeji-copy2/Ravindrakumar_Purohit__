@@ -462,6 +462,7 @@ input.bibsearch-form-input {
 // Your own name in publication lists: blue, and linked to your ORCID record.
 $me: 'a[href^="https://orcid.org/0009-0009-0061-1278"]';
 
+/*! purgecss start ignore */
 .publications ol.bibliography li .author #{$me} {
   color: #1d4ed8;
   border-bottom: 1px solid currentColor;
@@ -470,6 +471,7 @@ $me: 'a[href^="https://orcid.org/0009-0009-0061-1278"]';
 html[data-theme="dark"] .publications ol.bibliography li .author #{$me} {
   color: #7aa2ff;
 }
+/*! purgecss end ignore */
 
 // ---------------------------------------------------------------------------
 // Loading order: blocks appear from the top of the page downwards, settling at 1x scale.

@@ -1,6 +1,6 @@
 # Ravindrakumar M. Purohit
 
-> Ph.D. Candidate in Speech and Audio Signal Processing at Dhirubhai Ambani University (DAU, formerly DA-IICT), Gandhinagar, Gujarat, India.
+> Ph.D. Candidate at DAU, working on speech AI and low-resource languages.
 
 ## Contact
 - Website: https://ravindrakumarpurohit.xyz
@@ -8,10 +8,6 @@
 - ORCID: https://orcid.org/0009-0009-0061-1278
 - GitHub: https://github.com/iamshreeji-copy1
 - LinkedIn: https://www.linkedin.com/in/iamshreeji/
-
-## Research Interests
-Speech and audio signal processing, deep learning speech synthesis (text-to-speech and neural vocoders), voice conversion,
-speaker diarization, and audio deepfake detection for low-resource and Indic languages.
 
 ## Selected Publications
 - SSMamba-VC: selective state spaces for voice conversion (IJCNN 2026). https://doi.org/10.1109/ijcnn69854.2026.11729097

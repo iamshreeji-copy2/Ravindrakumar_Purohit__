@@ -9,6 +9,11 @@ require "cgi"
 # Front matter: `seo_title` (what follows the name) and `seo_description` (50-95 characters).
 # Neither changes anything visitors see on the page. Files without front matter are listed in
 # _data/seo.yml. A build warning appears when a description is missing or outside that length.
+#
+# A description comes from the first of these that exists, and never from the home page:
+#   1. `seo_description`  2. the page's own `description`  3. the start of its text
+#   4. "<title>, from the academic website of <name>."
+# test/seo_metadata.py checks the built pages and stops a publish that gets this wrong.
 module SeoMetadata
   LENGTH = (50..95)
   # Sections a page can sit under, for the "Home > Research > Voice Conversion" trail.
@@ -36,6 +41,20 @@ module SeoMetadata
 
     def capitalize(text)
       text.sub(/\A[a-z]/, &:upcase)
+    end
+
+    # Plain text cut to fit a link preview: a whole first sentence if one fits, else whole words.
+    def concise(source)
+      text = source.to_s.gsub(%r{<(script|style|figure|pre|table|h[1-6])\b.*?</\1>}mi, " ").gsub(/<[^>]*>/, " ")
+      text = CGI.unescapeHTML(text).gsub(/\[([^\]]*)\]\([^)]*\)/, '\1').delete("*`").split.join(" ")
+      return if text.length < 20
+      return text if text.length <= LENGTH.max
+
+      sentence = text[/\A.{#{LENGTH.min - 1},#{LENGTH.max - 1}}?[.!?](?= )/]
+      return sentence if sentence
+
+      cut = text[0, LENGTH.max]
+      "#{(cut[/\A.*(?= )/] || cut[0, LENGTH.max - 1]).sub(/[ ,;:(\-\u2013\u2014]+\z/, "")}\u2026"
     end
 
     def archive?(page)
@@ -80,9 +99,9 @@ module SeoMetadata
       title = page.data["seo_title"] || capitalize(page.data["title"].to_s)
       description = page.data["seo_description"]
       unless description
-        # Never the home page's text: say what this page is.
-        description = "#{title}, from the academic website of #{full_name(site)}."
-        Jekyll.logger.warn("SEO:", "#{url} has no seo_description; using a generic one")
+        description = concise(page.data["description"]) || concise(page.content) ||
+                      "#{title}, from the academic website of #{full_name(site)}."
+        Jekyll.logger.warn("SEO:", "#{url} has no seo_description; using: #{description}")
       end
 
       number = page.data.dig("pagination_info", "curr_page").to_i
@@ -109,7 +128,7 @@ module SeoMetadata
     end
 
     def block(site, meta, has_image)
-      name = full_name(site)
+      name = meta[:name] || full_name(site)
       title = "#{name} | #{meta[:title]}"
       url = address(site, meta[:url])
       lines = ["<title>#{CGI.escapeHTML(title)}</title>", tag("name", "description", meta[:description])]
@@ -222,7 +241,8 @@ module SeoMetadata
         next Jekyll.logger.warn("SEO:", "#{path} in _data/seo.yml was not built") unless File.file?(file)
 
         html = File.read(file, encoding: "utf-8")
-        meta = { title: values["title"], description: values["description"], url: clean("/#{path}"), type: "website" }
+        # `name` is for a page written by someone else; without it the site's owner is named.
+        meta = { name: values["name"], title: values["title"], description: values["description"], url: clean("/#{path}"), type: "website" }
         updated = rewrite(site, html, meta)
         File.write(file, updated) unless updated == html
       end

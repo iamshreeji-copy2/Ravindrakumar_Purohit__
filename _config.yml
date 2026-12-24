@@ -234,6 +234,7 @@ exclude:
   - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
+  - SEO_METADATA_AUDIT.md
   - readme_preview/
   - requirements.txt
   - test/

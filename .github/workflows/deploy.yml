@@ -53,6 +53,9 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      # A page with a missing, repeated or wrong title, description or link preview is not published.
+      - name: Check page titles and link previews
+        run: python3 test/seo_metadata.py _site
       - name: Upload
         uses: actions/upload-pages-artifact@v5
         with:

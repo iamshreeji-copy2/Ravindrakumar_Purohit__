@@ -4,3 +4,8 @@ standalone:
   diwali-2026/index.html:
     title: Diwali Greetings
     description: Warm Diwali wishes and greetings from Ravindrakumar M. Purohit.
+  # The unlisted greeting carries its own author's name.
+  diwali-2026/index1.html:
+    name: Maheshkumar M. Purohit
+    title: Diwali Greetings
+    description: Warm Diwali wishes and greetings from Maheshkumar M. Purohit.
